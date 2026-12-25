@@ -1,8 +1,8 @@
 # Hi there, I'm Anudeep Akella 👋
 
-**MSc Data Science | AI & Machine Learning Engineer | Cloud Infrastructure & Automation**
+**MSc Data Science | AI & Machine Learning Engineer**
 
-Welcome to my GitHub! I'm a Data Science Master's student passionate about building **scalable AI systems** and **automating infrastructure**. My expertise spans machine learning (PyTorch, TensorFlow), quantum computing research, and cloud operations (AWS, Linux). I'm particularly interested in **MLOps**—bridging machine learning and infrastructure to deploy AI systems that actually scale.
+Welcome to my GitHub! I'm a Data Science Master's student passionate about building **scalable AI systems** and **automating infrastructure**. My expertise spans machine learning (PyTorch, TensorFlow), quantum computing research, and cloud operations (AWS, Linux). 
 
 **📍 Vizianagaram, AP | 📧 anudeepakella@gmail.com | 📱 +91 8008969831 | 🔗 [GitHub](https://github.com/Anudeep-Akella) | [LinkedIn](https://www.linkedin.com/in/anudeep-akella-995a511a4/)**
 
@@ -46,7 +46,6 @@ Whether it's training neural networks, designing data pipelines, or automating i
 ### Machine Learning & AI
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit%20(Quantum)-6929C4?style=flat&logo=qiskit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 
@@ -81,7 +80,7 @@ Conducted comprehensive research on quantum noise models and their impact on var
 
 ---
 
-### **Real-Time Currency Converter API**
+### **Real-Time Currency Converter AP**
 *REST API Integration Project | Python, REST APIs, Error Handling*
 
 Built a production-ready currency conversion application integrating the Open Exchange Rates API. Implemented strict input validation, error handling, and mathematical operations for accurate, reliable conversions across multiple formats.
@@ -103,25 +102,14 @@ Designed and configured Amazon S3 storage buckets with secure access protocols. 
 
 ---
 
-### **Python Automation & Workflow Optimization**
-*System Automation Project | Python Scripting*
+### **Personal Study Assistant using RAG**
+*AI Project*
 
-Designed and deployed Python scripts for file manipulation, task automation, and system workflow optimization. Built automation tools that reduced manual intervention and increased system efficiency.
+Created a personal assistant chatbot that helps students to use their course material to explain the content, create quizzes, and create flashcards 
 
-**Why it matters**: Automation is the foundation of MLOps—managing data pipelines, model retraining, and infrastructure provisioning all rely on robust automation practices.
+**Why it matters**: It helps students to better understand their concepts and helps in preparing for the exams.
 
-**Technologies**: Python, Workflow Automation, System Scripting, Process Optimization
-
----
-
-### **Custom Data Visualization Tool**
-*Data Processing Project | Python, Matplotlib, Seaborn*
-
-Developed a custom visualization tool using Python libraries to process complex datasets and generate interactive visual reports. Demonstrated ability to transform raw data into actionable insights.
-
-**Why it matters**: Data visualization and exploratory analysis are critical for understanding model performance, debugging issues, and communicating results to stakeholders.
-
-**Technologies**: Python, Matplotlib, Seaborn, Data Analysis, Interactive Reporting
+**Technologies**: Python, Groq API, Streamlit
 
 ---
 
@@ -129,7 +117,11 @@ Developed a custom visualization tool using Python libraries to process complex 
 
 **MSc Data Science** — GITAM Deemed to be University, Visakhapatnam  
 *August 2025 - July 2027*  
-**GPA: 8.9/10.0** | Dean's List (Spring 2026)
+**GPA: 8.9/10.0**
+
+**BCA** - Aditya Degree College, Vizianagaram
+*November 2021 -  April 2024*
+**GPA: 8.4/10.0**
 
 Focus on machine learning, quantum computing, AI systems, and infrastructure automation.
 
@@ -137,8 +129,6 @@ Focus on machine learning, quantum computing, AI systems, and infrastructure aut
 
 ## 🚀 What I'm Currently Exploring
 
-- **MLOps & Model Deployment**: ML pipelines, model serving, and production systems
-- **Infrastructure-as-Code**: Terraform, CloudFormation, and automated infrastructure
 - **CI/CD Pipelines**: Continuous integration, testing, and deployment for ML systems
 - **Container Orchestration**: Docker, Kubernetes, and microservices for AI applications
 - **Advanced ML**: Generative AI, LLMs, and state-of-the-art model architectures
@@ -146,20 +136,13 @@ Focus on machine learning, quantum computing, AI systems, and infrastructure aut
 
 ---
 
-## 💡 My Philosophy
-
-*"Great AI systems are built at the intersection of innovation and reliability. It's not enough to train a model that works in a notebook—it needs to be deployed, monitored, and scaled. That's where MLOps comes in."*
-
----
-
 ## 🎯 Ideal Roles
 
 I'm actively seeking opportunities in:
-- 🤖 **MLOps Engineer** (Primary focus)
 - 🧠 **Machine Learning Engineer**
 - ☁️ **Data Engineer with Cloud Focus**
 - 🔄 **DevOps Engineer** (With AI/ML context)
-- 📊 **AI Systems Engineer**
+- 🤖 **AI Systems Engineer**(Primary focus)
 
 ---
 
@@ -176,4 +159,3 @@ I'm passionate about building scalable AI systems and exploring the intersection
 
 **"AI is only useful if it works at scale. Infrastructure is only interesting if it enables innovation."** 🚀
 
-*Open to fresher and entry-level roles in MLOps, AI Engineering, and Data Systems. Let's build something that scales!*
